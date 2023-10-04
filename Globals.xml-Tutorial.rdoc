@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <variables>
-    <var name="AnimalMaxCount" type="0" value="55"/>
+    <var name="AnimalMaxCount" type="0" value="55"/> // This is where your can control how many animals are spawned on the map at a time. It goes through 
+                                                        events along with globals for control.
     <var name="CleanupAvoidance" type="0" value="100"/>
     <var name="CleanupLifetimeDeadAnimal" type="0" value="320"/>
     <var name="CleanupLifetimeDeadInfected" type="0" value="120"/>
