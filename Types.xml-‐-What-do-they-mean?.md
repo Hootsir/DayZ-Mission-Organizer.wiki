@@ -30,3 +30,6 @@ Modifies the group in which area an item will spawn, including Farm, Industrial,
 
 **value name**  
 Adjusts the value group of an item, affecting how and where the item will spawn on the map. Options include Tier1,Tier2, Tier3,  and more.
+
+> [!NOTE]
+> Highlights information that users should take into account, even when skimming.
