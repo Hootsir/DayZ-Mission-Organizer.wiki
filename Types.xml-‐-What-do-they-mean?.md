@@ -1,7 +1,7 @@
 # Types.XML Definitions.
 
->[!WARNING] 
->**nominal**       
+> [!WARNING] 
+**nominal**       
 Determines how many of that item can be on your DayZ map.
 
 **lifetime**
@@ -29,7 +29,4 @@ Allows you to set a category for the item that affects where it spawns and how i
 Modifies the group in which area an item will spawn, including Farm, Industrial, Medic, Hunting, and more.
 
 **value name**  
-Adjusts the value group of an item, affecting how and where the item will spawn on the map. Options include Tier1,Tier2, Tier3,  and more.
-
-> [!NOTE]
-> Highlights information that users should take into account, even when skimming.
+Adjusts the value group of an item, affecting how and where the item will spawn on the map. Options include Tier1, Tier2, Tier3, and more.
