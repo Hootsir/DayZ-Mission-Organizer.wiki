@@ -1,6 +1,6 @@
 # Types.XML Definitions.
 
-**nominal**       
+[!WARNING]**nominal**       
 Determines how many of that item can be on your DayZ map.
 
 **lifetime**
