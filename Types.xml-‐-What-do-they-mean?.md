@@ -1,6 +1,6 @@
 # Types.XML Definitions.
 
-> [!WARNING] 
+[!WARNING] 
 **nominal**       
 Determines how many of that item can be on your DayZ map.
 
